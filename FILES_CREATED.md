@@ -4,7 +4,7 @@
 
 ### Configuration Files (2 files)
 ```
-✅ pom.xml                          - Maven configuration with dependencies
+✅ pom.xml                   - Maven configuration with dependencies
 ✅ src/main/resources/application.yml - Spring Boot application configuration
 ```
 
